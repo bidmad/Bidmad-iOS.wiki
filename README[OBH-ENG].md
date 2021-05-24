@@ -21,7 +21,7 @@
 
         target "Runner" do
          use_frameworks!
-         pod "OpenBiddingHelper", "1.2.1"
+         pod "OpenBiddingHelper", "1.2.2"
         ```
 
         Followed by entering the following command in Terminal.
@@ -81,24 +81,61 @@
 <br>
 
 ```
-@interface BannerViewController : UIViewController<BIDMADOpenBiddingBannerDelegate>
+@interface BannerViewController : UIViewController<BIDMADBannerDelegate>
 ...
 @end
+...
+__weak IBOutlet UIView *bannerContainer;
+...
 @implementation BannerViewController
 
 - (void)viewDidLoad {
     ...
     // "bannerSize"는 "banner_320_50" 고정값만 전달해주십시오
-    banner = [[OpenBiddingBanner alloc] initWithParentViewController:self rootView:self.BannerContainer bannerSize:banner_320_50];
+    banner = [[BIDMADBanner alloc] initWithParentViewController:self rootView:bannerContainer bannerSize:banner_320_50];
     [banner setZoneID:@"xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"];
     [banner setDelegate:self];
     [banner setRefreshInterval:60];
     ...
+}
+...
+- (IBAction)loadBanner:(id)sender {
     [banner requestBannerView]; // Request to load and view the banner
 }
 ...
 - (void)removeAds {
     [banner removeAds] // Remove Banner from UIView
+}
+```
+</details>
+
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+class ViewController: UIViewController, BIDMADOpenBiddingBannerDelegate {
+    @IBOutlet weak var adContainer: UIView!
+    var banner: OpenBiddingBanner!
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        banner = OpenBiddingBanner.init(parentViewController: self, rootView: adContainer, bannerSize: banner_320_50)
+        banner.zoneID = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+        banner.delegate = self
+        banner.refreshInterval = 60
+    }
+
+    @IBAction func requestAd(_ sender: Any) {
+        banner.requestView()
+    }
+
+    func removeAds() {
+        banner.removeAds()
+    }
+    
+    ...
 }
 ```
 </details>
@@ -120,6 +157,25 @@
 
 -(void)BIDMADOpenBiddingBannerLoad:(OpenBiddingBanner *)core {
     NSLog(@"BIDMADOpenBiddingBannerLoad");
+}
+```
+</details>
+
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+func bidmadOpenBiddingBannerAllFail(_ core: OpenBiddingBanner!) {
+    NSLog("BIDMADOpenBiddingAllFail")
+}
+
+func bidmadOpenBiddingBannerClosed(_ core: OpenBiddingBanner!) {
+    NSLog("BIDMADOpenBiddingBannerClosed")
+}
+
+func bidmadOpenBiddingBannerLoad(_ core: OpenBiddingBanner!) {
+    NSLog("BIDMADOpenBiddingBannerLoad")
 }
 ```
 </details>
@@ -157,6 +213,38 @@
 ```
 </details>
 
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+class ViewController: UIViewController, BIDMADOpenBiddingInterstitialDelegate {
+    var interstitial: OpenBiddingInterstitial!
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        interstitial = OpenBiddingInterstitial.init()
+        interstitial.zoneID = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+        interstitial.delegate = self
+        interstitial.parentViewController = self
+    }
+
+    @IBAction func loadAd(_ sender: Any) {
+        interstitial.loadView()
+    }
+    
+    func showAd() {
+        if (interstitial.isLoaded) {
+            interstitial.showView()
+        }
+    }
+
+    ...
+}
+```
+</details>
+
 ### Interstitial Callback Implementations
 
 <details markdown="1">
@@ -177,6 +265,29 @@
 }
 - (void)BIDMADOpenBiddingInterstitialAllFail:(OpenBiddingInterstitial *)core {
     NSLog(@"BIDMADOpenBiddingInterstitialAllFail");
+}
+```
+</details>
+
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+func bidmadOpenBiddingInterstitialClose(_ core: OpenBiddingInterstitial!) {
+    NSLog("BIDMADOpenBiddingInterstitialClose")
+}
+
+func bidmadOpenBiddingInterstitialShow(_ core: OpenBiddingInterstitial!) {
+    NSLog("BIDMADOpenBiddingInterstitialShow")
+}
+
+func bidmadOpenBiddingInterstitialLoad(_ core: OpenBiddingInterstitial!) {
+    NSLog("BIDMADOpenBiddingInterstitialLoad")
+}
+
+func bidmadOpenBiddingInterstitialAllFail(_ core: OpenBiddingInterstitial!) {
+    NSLog("BIDMADOpenBiddingInterstitialAllFail")
 }
 ```
 </details>
@@ -215,6 +326,36 @@
 ```
 </details>
 
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+class ViewController: UIViewController, BIDMADOpenBiddingRewardVideoDelegate {
+var reward: OpenBiddingRewardVideo!
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        
+        reward = OpenBiddingRewardVideo.init()
+        reward.zoneID = "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+        reward.delegate = self
+        reward.parentViewController = self
+    }
+
+    @IBAction func loadAd(_ sender: Any) {
+        reward.load()
+    }
+
+    func showAd() {
+        if (reward.isLoaded) {
+            reward.show()
+        }
+    }
+}
+```
+</details>
+
 ### Reward Callback Implementations
 
 <details markdown="1">
@@ -240,6 +381,33 @@
 
 - (void)BIDMADOpenBiddingRewardVideoSucceed:(OpenBiddingRewardVideo *)core {
     NSLog(@"BIDMADOpenBiddingRewardVideoSucceed");
+}
+```
+</details>
+
+<details markdown="1">
+<summary>Swift</summary>
+<br>
+
+```
+func bidmadOpenBiddingRewardVideoLoad(_ core: OpenBiddingRewardVideo!) {
+    NSLog("BIDMADOpenBiddingRewardVideoLoad");
+}
+
+func bidmadOpenBiddingRewardVideoAllFail(_ core: OpenBiddingRewardVideo!) {
+    NSLog("BIDMADOpenBiddingRewardVideoAllFail");
+}
+
+func bidmadOpenBiddingRewardVideoShow(_ core: OpenBiddingRewardVideo!) {
+    NSLog("BIDMADOpenBiddingRewardVideoShow");
+}
+
+func bidmadOpenBiddingRewardVideoClose(_ core: OpenBiddingRewardVideo!) {
+    NSLog("BIDMADOpenBiddingRewardVideoClose");
+}
+
+func bidmadOpenBiddingRewardVideoSucceed(_ core: OpenBiddingRewardVideo!) {
+    NSLog("BIDMADOpenBiddingRewardVideoSucceed");
 }
 ```
 </details>
