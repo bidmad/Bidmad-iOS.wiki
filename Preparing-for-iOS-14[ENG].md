@@ -144,5 +144,13 @@ Please add SKAdNetworkItems below to info.plist.
       <key>SKAdNetworkIdentifier</key>
       <string>ydx93a7ass.skadnetwork</string>
     </dict>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>238da6jt44.skadnetwork</string>
+    </dict>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>22mmun2rn5.skadnetwork</string>
+    </dict>
 </array>
 ```

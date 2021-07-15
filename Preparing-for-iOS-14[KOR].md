@@ -144,5 +144,13 @@ BidmadSDK에서 제공하는 AdNetwork들을 사용하기 위해 Info.plist에 S
       <key>SKAdNetworkIdentifier</key>
       <string>ydx93a7ass.skadnetwork</string>
     </dict>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>238da6jt44.skadnetwork</string>
+    </dict>
+    <dict>
+      <key>SKAdNetworkIdentifier</key>
+      <string>22mmun2rn5.skadnetwork</string>
+    </dict>
 </array>
 ```
