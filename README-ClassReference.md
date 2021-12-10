@@ -98,3 +98,22 @@
 |(void)BIDMADOfferwallSpendCurrencyFail:(BIDMADOfferwall *)core error:(NSString *)error;|Called when spending the currency was failed|
 |@property (nonatomic, strong) UIViewController* parentViewController;|Called when successfully initialized Offerwall Ad SDK|
 |@property (nonatomic, strong) UIViewController* parentViewController;|Called when the Offerwall Ad SDK fails to be initialized|
+
+### BidmadCommon
+- BidmadCommon Class
+
+|Function|Description|
+|---|---|
+|(void)setAdvertiserTrackingEnabled:(BOOL)enable|Advertiser Tracking Setting for Facebook Ad Network|
+|(BOOL)getAdvertiserTrackingEnabled|Get Advertiser Tracking Setting|
+|(void)reqAdTrackingAuthorizationWith:(void (^ _Nonnull)(BidmadTrackingAuthorizationStatus))completionHandler|Request and Show App Tracking Transparency Popup|
+|(void)setIsChildDirectedAds:(BOOL)isChildDirectedAdsNeeded|Set if child is using for COPPA Compliance|
+|(void)setUserConsentStatusForCCPACompliance:(BOOL)isUserConsent|Set consent for CCPA Compliance|
+|(void)setIsDebug:(BOOL)isDebug|Expose debug logs|
+|(BOOL)isDebug|Get if Debug logs are exposed|
+|(NSString * _Nonnull)bidmadVersion|Get the bidmad version|
+|(void)setTestDeviceId:(NSString * _Nonnull)testDeviceId|Set Test Device ID for Google Ad Networks|
+|(NSString * _Nonnull)testDeviceId|Get Test Device ID|
+|(NSNumber * _Nullable)isChildDirectedTreament|Get Property of Child directed ad setting|
+|(NSNumber * _Nullable)isUserConsentCCPA|Get Property of CCPA Consent|
+|(void)initializeSdk|Initialize Ad Networks supported by BidmadSDK|
