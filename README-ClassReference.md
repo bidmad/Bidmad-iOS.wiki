@@ -8,6 +8,7 @@
 |(id)initWithParentViewController:(UIViewController *)parentVC rootView:(UIView *)view bannerSize:(bannerSizeType) bannerTypeParam;|Banner Ad Initialization Method|
 | (void)requestBannerView;|Banner Ad Request Method| 
 | (void)removeAds;|Banner Ad Removal Method|
+| (void)setCUID:(NSString * _Nonnull)cuid;|Banner Ad CUID Setting|
 | @ property  (nonatomic, strong) NSString* zoneID;|Banner Ad ZoneId|
 
 ### BIDMADBannerDelegate
@@ -27,6 +28,7 @@
 |(id)init;|Intersetitial Ad Initialization Method|
 |(void)loadInterstitialView;|Interstitial Ad Request and load method| 
 |(void)showInterstitialView;|Show the interstitial Ad|
+|(void)setCUID:(NSString * _Nonnull)cuid;|Interstitial Ad CUID Setting|
 | @property (nonatomic, strong) UIViewController* parentViewController;|UIViewController property for viewing ads|
 | @ property  (nonatomic, strong) NSString* zoneID;|Interstitial Ad ZoneId|
 
@@ -49,6 +51,7 @@
 |(id)init;|Initialization method|
 |(void)loadRewardVideo;|Reward Ad Request method| 
 |(void)showRewardVideo;|Requested reward ad show method|
+|(void)setCUID:(NSString * _Nonnull)cuid;|Rewarded Ad CUID Setting|
 |@property (nonatomic, strong) UIViewController* parentViewController;|UIViewController Settings Property|
 |@property (nonatomic, strong) NSString* zoneID;Reward Video ZONE ID|
 
