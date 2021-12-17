@@ -5,3 +5,6 @@
 ([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/iOS-GDPR-Guide-%5BENG%5D) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/iOS-GDPR-Guide-%5BKOR%5D))
 - Preparing for iOS 14
 ([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/Preparing-for-iOS-14%5BENG%5D) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/Preparing-for-iOS-14%5BKOR%5D))
+- v4.1.0.0 API Migration Guide
+([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/%5BENG%5D-iOS-API-API-Migration-Guide) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/%5BKOR%5D-iOS-API-API-Migration-Guide))
+- CUID Setting Guide([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/%5BENG%5D-CUID-Setting-Guide) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/%5BKOR%5D-CUID-Setting-Guide))
