@@ -1,119 +1,531 @@
 ## Class Reference for BidmadSDK-iOS
 
-### BIDMADBanner
+### BidmadBannerAd
 - Banner Ad Class
 
-|Function|Description|
-|---|---|
-|(id)initWithParentViewController:(UIViewController *)parentVC rootView:(UIView *)view bannerSize:(bannerSizeType) bannerTypeParam;|Banner Ad Initialization Method|
-| (void)requestBannerView;|Banner Ad Request Method| 
-| (void)removeAds;|Banner Ad Removal Method|
-| (void)setCUID:(NSString * _Nonnull)cuid;|Banner Ad CUID Setting|
-| @ property  (nonatomic, strong) NSString* zoneID;|Banner Ad ZoneId|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BIDMADOpenBiddingBannerDelegate&gt; delegate</td>
+    <td>Banner Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) containerView:(UIView *) zoneID:(NSString *)</td>
+    <td>Banner Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Banner Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)setRefreshInterval:(NSInteger)</td>
+    <td>Banner Ad Refresh Time Setting Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>Banner Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (void)hide</td>
+    <td>Banner Ad Hiding Method</td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>Banner Ad Showing Method (When Hidden)</td>
+  </tr>
+  <tr>
+    <td>- (void)remove</td>
+    <td>Banner Ad Removal Method</td>
+  </tr>
+</tbody>
+</table>
 
-### BIDMADBannerDelegate
+### BIDMADOpenBiddingBannerDelegate
 - Banner Ad Callback
 
-|Function|Description|
-|---|---|
-|(void)BIDMADBannerAllFail:(BIDMADBanner *)core;|If error, the method gets called |
-|(void)BIDMADBannerLoad:(BIDMADBanner *)core;|If loaded, the method gets called|
-| (void)BIDMADBannerClick:(BIDMADBanner*) core;|If clicked, the method gets called|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingBannerLoad:(OpenBiddingBanner *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingBannerClick:(OpenBiddingBanner *)</td>
+    <td>If Clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingBannerAllFail:(OpenBiddingBanner *)</td>
+    <td>If Error, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingBannerClosed:(OpenBiddingBanner *)</td>
+    <td>If Closed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
 
-###  BIDMADInterstitial
+###  BidmadInterstitialAd
 -  Interstitial Ad Class 
 
-|Function|Description|
-|---|---|
-|(id)init;|Intersetitial Ad Initialization Method|
-|(void)loadInterstitialView;|Interstitial Ad Request and load method| 
-|(void)showInterstitialView;|Show the interstitial Ad|
-|(void)setCUID:(NSString * _Nonnull)cuid;|Interstitial Ad CUID Setting|
-| @property (nonatomic, strong) UIViewController* parentViewController;|UIViewController property for viewing ads|
-| @ property  (nonatomic, strong) NSString* zoneID;|Interstitial Ad ZoneId|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BIDMADOpenBiddingInterstitialDelegate&gt; delegate</td>
+    <td>Interstitial Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
+    <td>Interstitial Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Interstitial Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>Interstitial Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>Interstitial Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (BOOL)isLoaded</td>
+    <td>Check if the Interstitial Ad is loaded</td>
+  </tr>
+</tbody>
+</table>
 
-###  BIDMADInterstitialDelegate
+###  BIDMADOpenBiddingInterstitialDelegate
 -  Interstitial Callbacks 
 
-|Function|Description|
-|---|---|
-|(void)BIDMADInterstitialAllFail:(BIDMADInterstitial *)core;|If error, the method gets called|
-|(void)BIDMADInterstitialLoad:(BIDMADInterstitial *)core;|If request and loading are done, the method gets called| 
-|(void)BIDMADInterstitialClose:(BIDMADInterstitial *)core;|When the ad is closed, the method gets called|
-|(void)BIDMADInterstitialShow:(BIDMADInterstitial *)core;|When showing the interstitial ad, the method gets called |
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingInterstitialLoad:(OpenBiddingInterstitial *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingInterstitialShow:(OpenBiddingInterstitial *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingInterstitialClose:(OpenBiddingInterstitial *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingInterstitialAllFail:(OpenBiddingInterstitial *)</td>
+    <td>If failed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
 
-
-###  BIDMADReward
+###  BidmadRewardAd
 - Reward Ad Class 
 
-|Function|Description|
-|---|---|
-|(id)init;|Initialization method|
-|(void)loadRewardVideo;|Reward Ad Request method| 
-|(void)showRewardVideo;|Requested reward ad show method|
-|(void)setCUID:(NSString * _Nonnull)cuid;|Rewarded Ad CUID Setting|
-|@property (nonatomic, strong) UIViewController* parentViewController;|UIViewController Settings Property|
-|@property (nonatomic, strong) NSString* zoneID;Reward Video ZONE ID|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BIDMADOpenBiddingRewardVideoDelegate&gt; delegate</td>
+    <td>Reward Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
+    <td>Reward Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Reward Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>Reward Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>Reward Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (BOOL)isLoaded</td>
+    <td>Check if the Reward Ad is loaded</td>
+  </tr>
+</tbody>
+</table>
 
-###  BIDMADRewardVideoDelegate
+###  BIDMADOpenBiddingRewardVideoDelegate
 -  Reward Callbacks 
 
-|Function|Description|
-|---|---|
-|(void)BIDMADRewardVideoAllFail:(BIDMADRewardVideo *)core;|Called when reward ad error|
-|(void)BIDMADRewardVideoLoad:(BIDMADRewardVideo *)core;|Called if the ad is loaded successfully after requesting a reward ad| 
-|(void)BIDMADRewardVideoShow:(BIDMADRewardVideo *)core;|Called when reward ad is closed|
-|(void)BIDMADRewardVideoClose:(BIDMADRewardVideo *)core;|UIViewController Settings Property|
-|(void)BIDMADRewardVideoSucceed:(BIDMADRewardVideo *)core;|Called when the user completed watching the reward video |
-|(void)BIDMADRewardSkipped:(BIDMADRewardVideo *) core;|Called if reward conditions are not met|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardSkipped:(OpenBiddingRewardVideo *)</td>
+    <td>If skipped, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoLoad:(OpenBiddingRewardVideo *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoShow:(OpenBiddingRewardVideo *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoClick:(OpenBiddingRewardVideo *)</td>
+    <td>If Clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoClose:(OpenBiddingRewardVideo *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoSucceed:(OpenBiddingRewardVideo *)</td>
+    <td>If watching success, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOpenBiddingRewardVideoAllFail:(OpenBiddingRewardVideo *)</td>
+    <td>If failed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
 
-###  BIDMADOfferwall
-- Offerwall Ad Class 
+###  RewardInterstitialAd
+- RewardInterstitial Ad Class
 
-|Function|Description|
-|---|---|
-|(id)initWithZoneId:(NSString *)zoneId;|Offerwall Initialization|
-|(BOOL)isSDKInit;|Checks if the SDK for Offerwall was initialized| 
-|(void)loadOfferwall;|Offerwall Ad Request and Load method|
-|(void)showOfferwall;|Show the loaded ad|
-|(void)getCurrencyBalance;|Call the Offerwall SDK to check the current currency balance|
-|(void)spendCurrency:(int)amount;|Offerwall Currency Consumption method|
-|@property (nonatomic, strong) UIViewController* parentViewController;|UIViewController Setting Property|
-|@property (nonatomic, strong) NSString* zoneID;|Offerwall ZONE ID|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;OpenBiddingRewardInterstitialDelegate&gt; delegate</td>
+    <td>RewardInterstitial Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
+    <td>RewardInterstitial Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>RewardInterstitial Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>RewardInterstitial Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>RewardInterstitial Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (BOOL)isLoaded</td>
+    <td>Check if the RewardInterstitial Ad is loaded</td>
+  </tr>
+</tbody>
+</table> 
+
+###  OpenBiddingRewardInterstitialDelegate
+- RewardInterstitial Ad Callbacks
+
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialLoad:(OpenBiddingRewardInterstitial *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialShow:(OpenBiddingRewardInterstitial *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialClick:(OpenBiddingRewardInterstitial *)</td>
+    <td>If Clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialClose:(OpenBiddingRewardInterstitial *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialSkipped:(OpenBiddingRewardInterstitial *)</td>
+    <td>If skipped, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialSuccess:(OpenBiddingRewardInterstitial *)</td>
+    <td>If watching success, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingRewardInterstitialAllFail:(OpenBiddingRewardInterstitial *)</td>
+    <td>If failed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
+
+###  BidmadOfferwallAd
+- Offerwall Ad Class
+
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BIDMADOfferwallDelegate&gt; delegate</td>
+    <td>Offerwall Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
+    <td>Offerwall Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Offerwall Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>Offerwall Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>Offerwall Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (BOOL)isLoaded</td>
+    <td>Check if the Offerwall Ad is loaded</td>
+  </tr>
+  <tr>
+    <td>- (void)getCurrencyWithCurrencyReceivalCompletion:(void (^)(BOOL, NSInteger))</td>
+    <td>Get Currency from Offerwall Ad and call the escaping closure</td>
+  </tr>
+  <tr>
+    <td>- (void)spendCurrency:(NSInteger) currencySpenditureCompletion:(void (^)(BOOL, NSInteger))</td>
+    <td>Spend Currency from Offerwall Ad and call the escaping closure</td>
+  </tr>
+</tbody>
+</table>
 
 ###  BIDMADOfferwallDelegate
 -  Offerwall Callbacks 
 
-|Function|Description|
-|---|---|
-|(void)BIDMADOfferwallInitSuccess:(BIDMADOfferwall *)core;|Called when successfully initialized Offerwall Ad SDK|
-|(void)BIDMADOfferwallInitFail:(BIDMADOfferwall *)core error:(NSString *)error;|Called when the Offerwall Ad SDK fails to be initialized|
-|(void)BIDMADOfferwallLoadAd:(BIDMADOfferwall *)core;|Called when Offerwall ads are loaded successfully|
-|(void)BIDMADOfferwallShowAd:(BIDMADOfferwall *)core;|Called when Offerwall ad is shown|
-|(void)BIDMADOfferwallFailedAd:(BIDMADOfferwall *)core;|Called when Offerwall ad load fails|
-|(void)BIDMADOfferwallCloseAd:(BIDMADOfferwall *)core;|Called when closing an Offerwall ad|
-|(void)BIDMADOfferwallGetCurrencyBalanceSuccess:(BIDMADOfferwall *)core currencyName:(NSString *)currencyName balance:(int)balance;|Called when Offerwall advertising currency is loaded successfully |
-|(void)BIDMADOfferwallGetCurrencyBalanceFail:(BIDMADOfferwall *)core error:(NSString *)error;|Called when Offerwall advertising currency is loaded unsuccessfully|
-|(void)BIDMADOfferwallSpendCurrencySuccess:(BIDMADOfferwall *)core currencyName:(NSString *)currencyName balance:(int)balance;|Called when the currency was consumed successfully |
-|(void)BIDMADOfferwallSpendCurrencyFail:(BIDMADOfferwall *)core error:(NSString *)error;|Called when spending the currency was failed|
-|@property (nonatomic, strong) UIViewController* parentViewController;|Called when successfully initialized Offerwall Ad SDK|
-|@property (nonatomic, strong) UIViewController* parentViewController;|Called when the Offerwall Ad SDK fails to be initialized|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)BIDMADOfferwallLoadAd:(BIDMADOfferwall *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOfferwallShowAd:(BIDMADOfferwall *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOfferwallCloseAd:(BIDMADOfferwall *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOfferwallFailedAd:(BIDMADOfferwall *)</td>
+    <td>If failed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOfferwallInitSuccess:(BIDMADOfferwall *)</td>
+    <td>If initialization for Offerwall Ad success, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)BIDMADOfferwallInitFail:(BIDMADOfferwall *) error:(NSString *)</td>
+    <td>If initialization for Offerwall Ad failed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
+
+###  BidmadAppOpenAd
+-  BidmadAppOpenAd Class 
+
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;OpenBiddingAppOpenAdDelegate&gt; delegate</td>
+    <td>AppOpen Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
+    <td>AppOpen Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>AppOpen Ad Load Method </td>
+  </tr>
+  <tr>
+    <td>- (void)show</td>
+    <td>AppOpen Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setCUID:(NSString *)</td>
+    <td>AppOpen Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>- (void)deregisterForAppOpenAd</td>
+    <td>AppOpen Ad Deregister from Auto Loading</td>
+  </tr>
+  <tr>
+    <td>- (BOOL)isLoaded</td>
+    <td>Check if the AppOpen Ad is loaded</td>
+  </tr>
+</tbody>
+</table>
+
+###  OpenBiddingAppOpenAdDelegate
+-  AppOpen Ad Callbacks 
+
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)OpenBiddingAppOpenAdLoad:(OpenBiddingAppOpenAd *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingAppOpenAdShow:(OpenBiddingAppOpenAd *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingAppOpenAdClick:(OpenBiddingAppOpenAd *)</td>
+    <td>If Clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingAppOpenAdClose:(OpenBiddingAppOpenAd *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)OpenBiddingAppOpenAdAllFail:(OpenBiddingAppOpenAd *) code:(NSString *)</td>
+    <td>If failed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
 
 ### BidmadCommon
 - BidmadCommon Class
 
-|Function|Description|
-|---|---|
-|(void)setAdvertiserTrackingEnabled:(BOOL)enable|Advertiser Tracking Setting for Facebook Ad Network|
-|(BOOL)getAdvertiserTrackingEnabled|Get Advertiser Tracking Setting|
-|(void)reqAdTrackingAuthorizationWith:(void (^ _Nonnull)(BidmadTrackingAuthorizationStatus))completionHandler|Request and Show App Tracking Transparency Popup|
-|(void)setIsChildDirectedAds:(BOOL)isChildDirectedAdsNeeded|Set if child is using for COPPA Compliance|
-|(void)setUserConsentStatusForCCPACompliance:(BOOL)isUserConsent|Set consent for CCPA Compliance|
-|(void)setIsDebug:(BOOL)isDebug|Expose debug logs|
-|(BOOL)isDebug|Get if Debug logs are exposed|
-|(NSString * _Nonnull)bidmadVersion|Get the bidmad version|
-|(void)setTestDeviceId:(NSString * _Nonnull)testDeviceId|Set Test Device ID for Google Ad Networks|
-|(NSString * _Nonnull)testDeviceId|Get Test Device ID|
-|(NSNumber * _Nullable)isChildDirectedTreament|Get Property of Child directed ad setting|
-|(NSNumber * _Nullable)isUserConsentCCPA|Get Property of CCPA Consent|
-|(void)initializeSdk|Initialize Ad Networks supported by BidmadSDK|
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>+ (void)setAdvertiserTrackingEnabled:(BOOL)</td>
+    <td>Advertiser Tracking Setting for Facebook Ad Network</td>
+  </tr>
+  <tr>
+    <td>+ (BOOL)getAdvertiserTrackingEnabled</td>
+    <td>Get Advertiser Tracking Setting</td>
+  </tr>
+  <tr>
+    <td>+ (void)reqAdTrackingAuthorizationWith:(void (^)(BidmadTrackingAuthorizationStatus))</td>
+    <td>Request and Show App Tracking Transparency Popup</td>
+  </tr>
+  <tr>
+    <td>+ (void)setIsChildDirectedAds:(BOOL)</td>
+    <td>Set if child is using for COPPA Compliance</td>
+  </tr>
+  <tr>
+    <td>+ (void)setUserConsentStatusForCCPACompliance:(BOOL)</td>
+    <td>Set consent for CCPA Compliance</td>
+  </tr>
+  <tr>
+    <td>+ (void)setIsDebug:(BOOL)</td>
+    <td>Expose debug logs</td>
+  </tr>
+  <tr>
+    <td>+ (BOOL)isDebug</td>
+    <td>Get if Debug logs are exposed</td>
+  </tr>
+  <tr>
+    <td>+ (NSString *)bidmadVersion</td>
+    <td>Get the bidmad version</td>
+  </tr>
+  <tr>
+    <td>+ (void)setTestDeviceId:(NSString *)</td>
+    <td>Set Test Device ID for Google Ad Networks</td>
+  </tr>
+  <tr>
+    <td>+ (NSString *)testDeviceId</td>
+    <td>Get Test Device ID</td>
+  </tr>
+  <tr>
+    <td>+ (NSNumber * _Nullable)isChildDirectedTreament</td>
+    <td>Get Property of Child directed ad setting</td>
+  </tr>
+  <tr>
+    <td>+ (NSNumber * _Nullable)isUserConsentCCPA</td>
+    <td>Get Property of CCPA Consent</td>
+  </tr>
+  <tr>
+    <td>+ (void)initializeSdk</td>
+    <td>Initialize Ad Networks supported by BidmadSDK</td>
+  </tr>
+</tbody>
+</table>
