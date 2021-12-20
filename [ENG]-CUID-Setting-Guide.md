@@ -17,7 +17,7 @@ Also, it is recommended to use hashing of SHA256 or higher when configuring the 
 ### Development
 
 Configure the CUID before calling the load function and set it through the setCUID function.<br>
-setCUID is provided in each ad type class. For details, check [Reference] (https://github.com/bidmad/Bidmad-iOS/wiki/README-ClassReference).
+setCUID is provided in each ad type class. For details, check [Reference](https://github.com/bidmad/Bidmad-iOS/wiki/README-ClassReference).
 
 - Example
 
