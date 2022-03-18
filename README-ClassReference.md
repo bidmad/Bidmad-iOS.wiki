@@ -108,6 +108,10 @@
     <td>Interstitial Ad Set CUID Method</td>
   </tr>
   <tr>
+    <td>@property BOOL isAutoReload;</td>
+    <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
+  </tr>
+  <tr>
     <td>- (BOOL)isLoaded</td>
     <td>Check if the Interstitial Ad is loaded</td>
   </tr>
@@ -174,6 +178,10 @@
   <tr>
     <td>- (void)setCUID:(NSString *)</td>
     <td>Reward Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>@property BOOL isAutoReload;</td>
+    <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
   </tr>
   <tr>
     <td>- (BOOL)isLoaded</td>
@@ -254,6 +262,10 @@
   <tr>
     <td>- (void)setCUID:(NSString *)</td>
     <td>RewardInterstitial Ad Set CUID Method</td>
+  </tr>
+  <tr>
+    <td>@property BOOL isAutoReload;</td>
+    <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
   </tr>
   <tr>
     <td>- (BOOL)isLoaded</td>
