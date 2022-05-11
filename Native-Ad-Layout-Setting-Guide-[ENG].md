@@ -20,4 +20,4 @@ Below is the part of the XIB file of the Native Ad Layout attached to the sample
 2. Associate the views to expose the advertisement with the BIDMADNativeAdView internal outlet property.
 ![Layout_Guide_2](https://i.imgur.com/triKu4B.png)
 
-Then, use the appropriate XIB to create a BIDMADNativeAdView instance and use the [Native Ad Guide](https://github.com/bidmad/Bidmad-iOS/wiki/_new#native-ad-광고-로드-및-콜백-구현) to implement native advertising. <br>
+Then, use the appropriate XIB to create a BIDMADNativeAdView instance and refer to the [Native Ad Guide](https://github.com/bidmad/Bidmad-iOS/wiki/_new#native-ad-광고-로드-및-콜백-구현) to implement the native ad. <br>
