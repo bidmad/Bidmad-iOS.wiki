@@ -20,4 +20,4 @@ BidmadSDK Native Ad 는 레이아웃을 구성을 위해 다음과 같은 요소
 2. 광고를 노출시킬 뷰들을 BIDMADNativeAdView 내부 Outlet Property 와 연결시킵니다.
 ![Layout_Guide_2](https://i.imgur.com/triKu4B.png)
 
-이후, 해당 XIB를 사용해 BIDMADNativeAdView 인스턴스 생성해, [Native Ad Guide](https://github.com/bidmad/Bidmad-iOS/wiki/_new#native-ad-광고-로드-및-콜백-구현) 를 참고해 네이티브 광고 구현을 하십시오. <br>
+이후, 해당 XIB를 사용해 BIDMADNativeAdView 인스턴스 생성해, [Native Ad Guide](https://github.com/bidmad/Bidmad-iOS#native-ad-광고-로드-및-콜백-구현) 를 참고해 네이티브 광고 구현을 하십시오. <br>
