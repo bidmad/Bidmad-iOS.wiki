@@ -30,3 +30,16 @@ setCUID는 각 광고 타입별 Class에서 제공됩니다. 자세한 것은 [R
 
     [rewardAd load];
 ```
+
+-------
+
+### BidmadSDK v5.0.0 이상 버전 사용의 경우
+
+v5.0.0부터 CUID 설정 인터페이스 "setCUID:(NSString *)"가 BidmadCommon 클래스로 이동되었습니다.<br>
+CUID 설정은 다음 예를 참조하십시오.
+
+- 예시
+
+```
+     [BidmadCommon setCuid:@"<#Your CUID#>"];
+```

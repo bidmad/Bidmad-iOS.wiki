@@ -30,3 +30,16 @@ setCUID is provided in each ad type class. For details, check [Reference](https:
 
     [rewardAd load];
 ```
+
+-------
+
+### For BidmadSDK v5.0.0 or higher
+
+From v5.0.0, CUID setting interface "setCUID:(NSString *)" has been moved to BidmadCommon class.<br>
+Please refer to the following example for setting CUID.
+
+- Example
+
+```
+    [BidmadCommon setCuid:@"<#Your CUID#>"];
+``` 
