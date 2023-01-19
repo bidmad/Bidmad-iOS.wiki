@@ -14,64 +14,64 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
 
 다음 가이드에서는 XIB를 설정하고 XIB 파일을 BIDMADNativeAdView에 연결하는 방법을 소개합니다.<br>
 
-Xcode 탭에서 New → File 을 선택합니다<br>
+1. Xcode 탭에서 New → File 을 선택합니다<br>
 
-![Image1](https://i.imgur.com/uWBGdi3.png)
+    ![Image1](https://i.imgur.com/uWBGdi3.png)
 
-iOS → User Interface → Empty 를 선택합니다<br>
+2. iOS → User Interface → Empty 를 선택합니다<br>
 
-![Image2](https://i.imgur.com/6FYsbox.png)
+    ![Image2](https://i.imgur.com/6FYsbox.png)
 
-원하는 파일 이름을 지정하고 "create" 버튼을 클릭하십시오.<br>
+3. 원하는 파일 이름을 지정하고 "create" 버튼을 클릭하십시오.<br>
 
-![Image3](https://i.imgur.com/OuxDigU.png)
+    ![Image3](https://i.imgur.com/OuxDigU.png)
 
-"+" 버튼 선택 후 "UIView" 검색 후 "View" 더블 클릭하십시오.<br>
+4. "+" 버튼 선택 후 "UIView" 검색 후 "View" 더블 클릭하십시오.<br>
 
-![Image4](https://i.imgur.com/4RohbHd.png)
+    ![Image4](https://i.imgur.com/4RohbHd.png)
 
-Inspector Area의 "Identity Inspector"에서 Custom Class를 "BIDMADNativeAdView"로 설정합니다.<br>
+5. Inspector Area의 "Identity Inspector"에서 Custom Class를 "BIDMADNativeAdView"로 설정합니다.<br>
 
-![Image5](https://i.imgur.com/DH5Dm5N.png)
+    ![Image5](https://i.imgur.com/DH5Dm5N.png)
 
-설정된 View를 기반으로 UI를 구성합니다.<br>
+6. 설정된 View를 기반으로 UI를 구성합니다.<br>
 
-![Image6](https://i.imgur.com/7dBlYeB.png)
+    ![Image6](https://i.imgur.com/7dBlYeB.png)
 
-"네비게이션 영역"에서 설정된 UI가 포함된 XIB 파일을 마우스 오른쪽 버튼으로 클릭한 다음 "Open As" 및 "Source Code"를 클릭합니다.<br>
+7. "네비게이션 영역"에서 설정된 UI가 포함된 XIB 파일을 마우스 오른쪽 버튼으로 클릭한 다음 "Open As" 및 "Source Code"를 클릭합니다.<br>
 
-![Image7](https://i.imgur.com/xvKyIif.png)
+    ![Image7](https://i.imgur.com/xvKyIif.png)
 
-XIB 파일 소스 코드에서 사용자 정의 클래스로 "BIDMADNativeAdView" 값이 있는 보기를 찾으십시오.<br>
+8. XIB 파일 소스 코드에서 사용자 정의 클래스로 "BIDMADNativeAdView" 값이 있는 보기를 찾으십시오.<br>
 
-![Image8](https://i.imgur.com/DsOtjMH.png)
+    ![Image8](https://i.imgur.com/DsOtjMH.png)
 
-BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 항목**들을 복사하여 붙여넣습니다.<br>
+9. BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 항목**들을 복사하여 붙여넣습니다.<br>
 
-![Image9](https://i.imgur.com/I5HaNuh.png)
+    ![Image9](https://i.imgur.com/I5HaNuh.png)
 
-  **Connections 항목들 (복사 붙여넣기 하십시오)**
+    **Connections 항목들 (복사 붙여넣기 하십시오)**
 
-  ```
-  <connections>
-      <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
-      <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
-      <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
-      <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
-      <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
-      <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
-      <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
-      <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
-      <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
-  </connections>
-  ```
+    ```
+    <connections>
+        <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
+        <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
+        <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
+        <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
+        <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
+        <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
+        <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
+        <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
+        <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
+    </connections>
+    ```
 
-그런 다음 View ID를 검색하여 회색 상자의 "destination=" 오른쪽에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
+10. 그런 다음 View ID를 검색하여 회색 상자의 "destination=" 오른쪽에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
 
-![Image10](https://i.imgur.com/QlZwql0.png)
+    ![Image10](https://i.imgur.com/QlZwql0.png)
 
-"연결"에서 불필요한 요소를 삭제하십시오. 아래 예시에서 "Store View", "Star Rating View", "Price View", "Advertising View"는 필요하지 않으므로 예시로 삭제하였습니다.<br>
+11. "연결"에서 불필요한 요소를 삭제하십시오. 아래 예시에서 "Store View", "Star Rating View", "Price View", "Advertising View"는 필요하지 않으므로 예시로 삭제하였습니다.<br>
 
-![Image11](https://i.imgur.com/WOOGyiw.gif)
+    ![Image11](https://i.imgur.com/WOOGyiw.gif)
 
-"CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
+12. "CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
