@@ -1,23 +1,77 @@
 # Native Ad Layout Setting Guide
 ---
-BidmadSDK Native Ad 는 레이아웃을 구성을 위해 다음과 같은 요소를 제공하고 있습니다. 
+BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 제공합니다.
 
-- mediaViewCustom : 네트워크에서 받은 광고 이미지를 출력할 뷰
-- iconViewCustom : 네트워크에서 받은 광고 아이콘을 출력할 뷰
-- bodyViewCustom : 본문 노출을 위한 텍스트 뷰
-- headlineViewCustom : 타이틀 노출을 위한 텍스트 뷰
-- callToActionViewCustom : 액션 수행을 위한 버튼 뷰
-- advertiserViewCustom : 광고주 이름을 노출하기 위한 Label 뷰
-- starRatingViewCustom : 앱 설치 광고일 경우, 평점을 노출하기 위한 뷰
-- priceViewCustom : 가격에 대한 노출을 위한 Label 뷰
-- storeViewCustom : 앱스토어 이름 노출을 위한 Label 뷰
+- mediaViewCustom : 수신한 광고 이미지 및 미디어
+- iconViewCustom : 광고 아이콘
+- bodyViewCustom : 바디 (자세한 설명) 노출을 위한 텍스트
+- HeadlineViewCustom: 제목 노출을 위한 텍스트
+- callToActionViewCustom : 버튼 동작을 수행하기 위한 버튼
+- advertiserViewCustom : 광고주 이름을 노출하는 라벨
+- starRatingViewCustom : 앱 설치 광고의 경우 조회하여 평점 노출을 위한 라벨
+- priceViewCustom: 가격 노출을 위한 라벨
+- storeViewCustom : 앱 스토어 이름 노출을 위한 라벨
 
-아래는 Sample에 첨부된 Native Ad Layout 중 XIB 파일 중, BIDMADNativeAdView 클래스 및 Outlet 설정에 대한 부분입니다.
+다음 가이드에서는 XIB를 설정하고 XIB 파일을 BIDMADNativeAdView에 연결하는 방법을 소개합니다.<br>
 
-1. 광고를 노출시킬 뷰 요소 상단 Parent View 를 "BIDMADNativeAdView" 클래스로 설정합니다.
-![Layout_Guide_1](https://i.imgur.com/32ciAsN.png)
+Xcode 탭에서 New → File 을 선택합니다<br>
 
-2. 광고를 노출시킬 뷰들을 BIDMADNativeAdView 내부 Outlet Property 와 연결시킵니다.
-![Layout_Guide_2](https://i.imgur.com/triKu4B.png)
+![Image1](https://i.imgur.com/uWBGdi3.png)
 
-이후, 해당 XIB를 사용해 BIDMADNativeAdView 인스턴스 생성해, [Native Ad Guide](https://github.com/bidmad/Bidmad-iOS#native-ad-광고-로드-및-콜백-구현) 를 참고해 네이티브 광고 구현을 하십시오. <br>
+iOS → User Interface → Empty 를 선택합니다<br>
+
+![Image2](https://i.imgur.com/6FYsbox.png)
+
+원하는 파일 이름을 지정하고 "create" 버튼을 클릭하십시오.<br>
+
+![Image3](https://i.imgur.com/OuxDigU.png)
+
+"+" 버튼 선택 후 "UIView" 검색 후 "View" 더블 클릭하십시오.<br>
+
+![Image4](https://i.imgur.com/4RohbHd.png)
+
+Inspector Area의 "Identity Inspector"에서 Custom Class를 "BIDMADNativeAdView"로 설정합니다.<br>
+
+![Image5](https://i.imgur.com/DH5Dm5N.png)
+
+설정된 View를 기반으로 UI를 구성합니다.<br>
+
+![Image6](https://i.imgur.com/7dBlYeB.png)
+
+"네비게이션 영역"에서 설정된 UI가 포함된 XIB 파일을 마우스 오른쪽 버튼으로 클릭한 다음 "Open As" 및 "Source Code"를 클릭합니다.<br>
+
+![Image7](https://i.imgur.com/xvKyIif.png)
+
+XIB 파일 소스 코드에서 사용자 정의 클래스로 "BIDMADNativeAdView" 값이 있는 보기를 찾으십시오.<br>
+
+![Image8](https://i.imgur.com/DsOtjMH.png)
+
+BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 항목**들을 복사하여 붙여넣습니다.<br>
+
+![Image9](https://i.imgur.com/I5HaNuh.png)
+
+  **Connections 항목들 (복사 붙여넣기 하십시오)**
+
+  ```
+  <connections>
+      <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
+      <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
+      <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
+      <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
+      <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
+      <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
+      <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
+      <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
+      <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
+  </connections>
+  ```
+
+그런 다음 View ID를 검색하여 회색 상자의 "destination=" 오른쪽에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
+
+![Image10](https://i.imgur.com/QlZwql0.png)
+
+"연결"에서 불필요한 요소를 삭제하십시오. 아래 예시에서 "Store View", "Star Rating View", "Price View", "Advertising View"는 필요하지 않으므로 예시로 삭제하였습니다.<br>
+
+![Image11](https://i.imgur.com/WOOGyiw.gif)
+
+"CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
