@@ -62,7 +62,7 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
 10. Inside the connections code block under "IBOutlet Settings" copy and paste the code below according to the native ad UI elements you are using.<br>
     For example, if you want to use the "headlineViewCustom" (title) view, copy and paste the code line whose property value is "headlineViewCustom" among the items below.<br>
     <br>
-    **Example GIF (If the animation is not playing, please click the gif below to play it)**<br>
+    **Example GIF (If the animation is not playing, please open the gif in new tab to force playing)**<br>
     ![Image10](https://i.imgur.com/vu5heR9.gif)
     
     **Lines of code that should be placed inside the connections code block**
