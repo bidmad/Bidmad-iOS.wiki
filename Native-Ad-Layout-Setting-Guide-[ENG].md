@@ -59,7 +59,7 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
     </connections>
     ```
 
-10. Inside the connections code block under "<!--IBOutlet Settings-->" copy and paste the code below according to the native ad UI elements you are using.<br>
+10. Inside the connections code block under "IBOutlet Settings" copy and paste the code below according to the native ad UI elements you are using.<br>
     For example, if you want to use the "headlineViewCustom" (title) view, copy and paste the code line whose property value is "headlineViewCustom" among the items below.<br>
     <br>
     **Example GIF**<br>

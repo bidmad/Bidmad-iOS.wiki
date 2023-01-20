@@ -59,7 +59,7 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
     </connections>
     ```
 
-10. connections 코드 블록 내부 "<!--IBOutlet Settings-->" 아래 사용하시는 네이티브 광고 UI 요소들에 따라 아래 코드를 복사 붙여넣기 하세요.<br>
+10. connections 코드 블록 내부 "IBOutlet Settings" 아래 사용하시는 네이티브 광고 UI 요소들에 따라 아래 코드를 복사 붙여넣기 하세요.<br>
     예를 들어, "headlineViewCustom" (타이틀) 뷰를 사용하시고 싶다면, 아래 항목 중 property 값이 "headlineViewCustom" 인 코드 라인을 복사해 붙여넣으시면 됩니다.<br>
     <br>
     **예시 GIF**<br>
