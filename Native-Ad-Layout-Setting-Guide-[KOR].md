@@ -46,32 +46,40 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
 
     ![Image8](https://i.imgur.com/DsOtjMH.png)
 
-9. BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 항목**들을 복사하여 붙여넣습니다.<br>
+9. BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 코드 블록**을 복사하여 붙여넣습니다.<br>
 
-    ![Image9](https://i.imgur.com/I5HaNuh.png)
+    ![Image9](https://i.imgur.com/h8863zy.jpg)
 
-    **Connections 항목들 (복사 붙여넣기 하십시오)**
+    **connections 코드 블록 (복사 붙여넣기 하십시오)**
 
     ```
     <connections>
-        <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
-        <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
-        <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
-        <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
-        <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
-        <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
-        <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
-        <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
-        <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
+        <!--IBOutlet Settings-->
+        
     </connections>
     ```
 
-10. 그런 다음 View ID를 검색하여 회색 상자의 "destination=" 오른쪽에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
+10. connections 코드 블록 내부 "<!--IBOutlet Settings-->" 아래 사용하시는 네이티브 광고 UI 요소들에 따라 아래 코드를 복사 붙여넣기 하세요.<br>
+    예를 들어, "headlineViewCustom" (타이틀) 뷰를 사용하시고 싶다면, 아래 항목 중 property 값이 "headlineViewCustom" 인 코드 라인을 복사해 붙여넣으시면 됩니다.<br>
+    <br>
+    **예시 GIF**<br>
+    ![Image10](https://i.imgur.com/vu5heR9.gif)
+    
+    **connections 코드 블록 내부에 배치해야할 코드 라인**
+    ```
+    <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
+    <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
+    <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
+    <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
+    <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
+    <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
+    <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
+    <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
+    <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
+    ```
 
-    ![Image10](https://i.imgur.com/QlZwql0.png)
+11. 그런 다음 View ID를 검색하여 "destination=" 오른쪽 회색 상자에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
 
-11. "연결"에서 불필요한 요소를 삭제하십시오. 아래 예시에서 "Store View", "Star Rating View", "Price View", "Advertising View"는 필요하지 않으므로 예시로 삭제하였습니다.<br>
-
-    ![Image11](https://i.imgur.com/WOOGyiw.gif)
+    ![Image11](https://i.imgur.com/QlZwql0.png)
 
 12. "CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
