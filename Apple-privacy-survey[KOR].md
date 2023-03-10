@@ -99,15 +99,15 @@
     <tr>
       <td>정확한 위치</td>
       <td>소수점 아래 3자리 이상 해상도의 위도 및 경도로 사용자 또는 기기의 위치를 설명하는 정보</td>
-      <td align="center">O</td>
-      <td>Ad Network</td>
+      <td align="center">X</td>
+      <td></td>
       <td></td>
     </tr>
     <tr>
       <td>대략적인 위치</td>
       <td>소수점 아래 3자리 미만 해상도의 위도 및 경도로 사용자 또는 기기의 위치를 설명하는 정보(예: 위치 추정 서비스)</td>
-      <td align="center">O</td>
-      <td>Ad Network</td>
+      <td align="center">X</td>
+      <td></td>
       <td></td>
     </tr>
     <tr>
