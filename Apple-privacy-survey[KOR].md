@@ -165,7 +165,7 @@
       <td>고객지원</td>
       <td>고객 지원 요청 시 사용자가 생성한 데이터</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td>Tapjoy 오퍼월 광고 사용자 한정</td>
     </tr>
     <tr>
@@ -202,14 +202,14 @@
       <td>사용자 ID</td>
       <td>예: 대화명, 핸들, 계정 ID, 배정된 사용자 ID, 고객 번호, 특정 사용자 또는 계정을 식별하는 데 사용할 수 있는 기타 사용자 또는 계정 레벨 ID</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
       <td>기기 ID</td>
       <td>예: 기기의 광고 식별자 또는 기타 기기 레벨 ID</td>
       <td align="center">O</td>
-      <td>Bidmad / Ad Network</td>
+      <td>Bidmad / Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
@@ -219,7 +219,7 @@
       <td>구입 내역</td>
       <td>계정 또는 개인의 구입 항목 또는 구입 경향</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td>Tapjoy 광고 한정으로 CPA 오퍼 전환 광고 대한 정보 수집</td>
     </tr>
     <tr>
@@ -229,14 +229,14 @@
       <td>제품 상호 작용</td>
       <td>예: 앱 실행, 탭, 클릭, 스크롤 정보, 음악 청취 데이터, 비디오 조회, 게임에서 저장된 장소, 비디오, 노래 또는 사용자가 앱과 상호작용하는 방법에 대한 기타 정보</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
       <td>광고 데이터</td>
       <td>예: 사용자가 본 광고에 대한 정보</td>
       <td align="center">O</td>
-      <td>Bidmad / Ad Network</td>
+      <td>Bidmad / Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
@@ -253,14 +253,14 @@
       <td>충돌 데이터</td>
       <td>예: 충돌 로그</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
       <td>실적 데이터</td>
       <td>예: 실행 시간, 무반응률 또는 에너지 사용</td>
       <td align="center">O</td>
-      <td>Ad Network</td>
+      <td>Ad Network (타사 광고)</td>
       <td></td>
     </tr>
     <tr>
@@ -277,7 +277,7 @@
       <td>기타 데이터 유형</td>
       <td>언급되지 않은 기타 데이터 유형</td>
       <td align="center">O</td>
-      <td>Bidmad / Ad Network</td>
+      <td>Bidmad / Ad Network (타사 광고)</td>
       <td>앱 패키지 명, 장치 언어, 제조업체, 모델, 화면 크기 등</td>
     </tr>
   </tbody>
