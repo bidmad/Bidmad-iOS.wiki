@@ -25,28 +25,40 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
 3. Please specify the desired file name and click on the "Create" button. <br>
 
     ![Image3](https://i.imgur.com/OuxDigU.png)
+    
+4. Setup the view structure to as follows:
 
-4. After selecting the "+" button, double-click on the "View" after searching for "UIView"<br>
+    ![AdditionalImage1](https://i.imgur.com/Bt8jOqD.png)
+    
+5. In the "Identity Inspector" of the Inspector Area, set the Custom Class of the View inside the top view to "BIDMADNativeAdViewContainer"
 
-    ![Image4](https://i.imgur.com/4RohbHd.png)
+    ![AdditionalImage2](https://i.imgur.com/3uBMbLE.png)
+    
+6. Set the constraints around the view as follows:
 
-5. In the "Identity Inspector" of the Inspector Area, set the Custom Class to "BIDMADNativeAdView".<br>
+    ![AdditionalImage3](https://i.imgur.com/KGBxLJe.png)
+    
+7. In the "Identity Inspector" of the Inspector Area, set the Custom Class of the View inside the top view to "BIDMADNativeAdView"
 
-    ![Image5](https://i.imgur.com/DH5Dm5N.png)
+    ![AdditionalImage4](https://i.imgur.com/3D8O761.png)
+    
+8. Set the constraints around the view as follows:
 
-6. Using the set View as a basis, configure the UI.<br>
+    ![AdditionalImage5](https://i.imgur.com/QlcxzjL.png)
 
-    ![Image6](https://i.imgur.com/7dBlYeB.png)
+9. Using the set View as a basis, configure the UI.<br>
 
-7. In the "Navigation Area", right-click on the XIB file containing the set UI, and then click on "Open As" and "Source Code".<br>
+    ![Image6](https://i.imgur.com/PHniKoR.png)
+
+10. In the "Navigation Area", right-click on the XIB file containing the set UI, and then click on "Open As" and "Source Code".<br>
 
     ![Image7](https://i.imgur.com/xvKyIif.png)
 
-8. In the XIB file source code, find the View with the value of "BIDMADNativeAdView" as a custom class.<br>
+11. In the XIB file source code, find the View with the value of "BIDMADNativeAdView" as a custom class.<br>
 
     ![Image8](https://i.imgur.com/DsOtjMH.png)
 
-9. Copy and paste the **connections code block** below into the code block corresponding to the BIDMADNativeAdView class.<br>
+12. Copy and paste the **connections code block** below into the code block corresponding to the BIDMADNativeAdView class.<br>
 
     ![Image9](https://i.imgur.com/h8863zy.jpg)
 
@@ -59,7 +71,7 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
     </connections>
     ```
 
-10. Inside the connections code block under "IBOutlet Settings" copy and paste the code below according to the native ad UI elements you are using.<br>
+13. Inside the connections code block under "IBOutlet Settings" copy and paste the code below according to the native ad UI elements you are using.<br>
     For example, if you want to use the "headlineViewCustom" (title) view, copy and paste the code line whose property value is "headlineViewCustom" among the items below.<br>
     <br>
     **Example GIF (If the animation is not playing, please open the gif in new tab to force playing)**<br>
@@ -78,9 +90,9 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
     <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
     ```
 
-11. Then search for the View ID and paste the ID into into the gray box on the right side of "destination=". The View ID can be identified through the "id=" value as shown in the image below.<br>
+14. Then search for the View ID and paste the ID into into the gray box on the right side of "destination=". The View ID can be identified through the "id=" value as shown in the image below.<br>
 
     ![Image11](https://i.imgur.com/QlZwql0.png)
 
-12. If you press "CMD + S" to save, XIB design for Native advertisement is completed.<br>
+15. If you press "CMD + S" to save, XIB design for Native advertisement is completed.<br>
 

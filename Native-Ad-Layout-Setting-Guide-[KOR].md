@@ -25,28 +25,40 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
 3. 원하는 파일 이름을 지정하고 "create" 버튼을 클릭하십시오.<br>
 
     ![Image3](https://i.imgur.com/OuxDigU.png)
+    
+4. 다음과 같이 뷰 구조를 설정하십시오:
 
-4. "+" 버튼 선택 후 "UIView" 검색 후 "View" 더블 클릭하십시오.<br>
+    ![AdditionalImage1](https://i.imgur.com/Bt8jOqD.png)
+    
+5. "Inspector Area"의 "Identity Inspector"에서 상위 뷰 내부의 뷰의 사용자 정의 클래스를 "BIDMADNativeAdViewContainer"로 설정하십시오.
 
-    ![Image4](https://i.imgur.com/4RohbHd.png)
+    ![AdditionalImage2](https://i.imgur.com/3uBMbLE.png)
+    
+6. 다음과 같이 뷰 Constraints를 설정하십시오:
 
-5. Inspector Area의 "Identity Inspector"에서 Custom Class를 "BIDMADNativeAdView"로 설정합니다.<br>
+    ![AdditionalImage3](https://i.imgur.com/KGBxLJe.png)
+    
+7. "Inspector Area"의 "Identity Inspector"에서 상위 뷰 내부의 뷰의 사용자 정의 클래스를 "BIDMADNativeAdView"로 설정하십시오.
 
-    ![Image5](https://i.imgur.com/DH5Dm5N.png)
+    ![AdditionalImage4](https://i.imgur.com/3D8O761.png)
+    
+8. 다음과 같이 뷰 Constraints를 설정하십시오:
 
-6. 설정된 View를 기반으로 UI를 구성합니다.<br>
+    ![AdditionalImage5](https://i.imgur.com/QlcxzjL.png)
 
-    ![Image6](https://i.imgur.com/7dBlYeB.png)
+9. 설정된 View를 기반으로 UI를 구성합니다.<br>
 
-7. "네비게이션 영역"에서 설정된 UI가 포함된 XIB 파일을 마우스 오른쪽 버튼으로 클릭한 다음 "Open As" 및 "Source Code"를 클릭합니다.<br>
+    ![Image6](https://i.imgur.com/PHniKoR.png)
+
+10. "네비게이션 영역"에서 설정된 UI가 포함된 XIB 파일을 마우스 오른쪽 버튼으로 클릭한 다음 "Open As" 및 "Source Code"를 클릭합니다.<br>
 
     ![Image7](https://i.imgur.com/xvKyIif.png)
 
-8. XIB 파일 소스 코드에서 사용자 정의 클래스로 "BIDMADNativeAdView" 값이 있는 보기를 찾으십시오.<br>
+11. XIB 파일 소스 코드에서 사용자 정의 클래스로 "BIDMADNativeAdView" 값이 있는 보기를 찾으십시오.<br>
 
     ![Image8](https://i.imgur.com/DsOtjMH.png)
 
-9. BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 코드 블록**을 복사하여 붙여넣습니다.<br>
+12. BIDMADNativeAdView 클래스에 해당하는 코드 블록에 아래 **connections 코드 블록**을 복사하여 붙여넣습니다.<br>
 
     ![Image9](https://i.imgur.com/h8863zy.jpg)
 
@@ -59,7 +71,7 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
     </connections>
     ```
 
-10. connections 코드 블록 내부 "IBOutlet Settings" 아래 사용하시는 네이티브 광고 UI 요소들에 따라 아래 코드를 복사 붙여넣기 하세요.<br>
+13. connections 코드 블록 내부 "IBOutlet Settings" 아래 사용하시는 네이티브 광고 UI 요소들에 따라 아래 코드를 복사 붙여넣기 하세요.<br>
     예를 들어, "headlineViewCustom" (타이틀) 뷰를 사용하시고 싶다면, 아래 항목 중 property 값이 "headlineViewCustom" 인 코드 라인을 복사해 붙여넣으시면 됩니다.<br>
     <br>
     **예시 GIF (애니메이션 실행이 되지 않을 경우, 아래 GIF 를 새탭에서 열어 확인 가능합니다)**<br>
@@ -78,8 +90,8 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
     <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
     ```
 
-11. 그런 다음 View ID를 검색하여 "destination=" 오른쪽 회색 상자에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
+14. 그런 다음 View ID를 검색하여 "destination=" 오른쪽 회색 상자에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
 
     ![Image11](https://i.imgur.com/QlZwql0.png)
 
-12. "CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
+15. "CMD + S"를 눌러 저장하면 Native 광고를 위한 XIB 디자인이 완료됩니다.<br>
