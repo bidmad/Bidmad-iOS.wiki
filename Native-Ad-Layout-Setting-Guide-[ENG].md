@@ -7,10 +7,6 @@ BidmadSDK Native Ad provides the following elements for configuring the layout:
 - bodyViewCustom : Text view for body exposure
 - HeadlineViewCustom: Text View for Title Exposure
 - callToActionViewCustom : Button view for performing button action
-- advertiserViewCustom : Label view to expose advertiser name
-- starRatingViewCustom : For app installation ads, view to expose ratings
-- priceViewCustom: Label view for exposure to price
-- storeViewCustom : Label view for exposing app store names
 
 The following guide introduces you to setting the XIB and connecting your XIB file to BIDMADNativeAdView.<br>
 
@@ -79,15 +75,11 @@ The following guide introduces you to setting the XIB and connecting your XIB fi
     
     **Lines of code that should be placed inside the connections code block**
     ```
-    <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
     <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
     <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
     <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
     <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
     <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
-    <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
-    <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
-    <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
     ```
 
 14. Then search for the View ID and paste the ID into into the gray box on the right side of "destination=". The View ID can be identified through the "id=" value as shown in the image below.<br>
