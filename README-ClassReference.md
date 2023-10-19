@@ -28,10 +28,6 @@
     <td>Banner Ad Refresh Time Setting Method</td>
   </tr>
   <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>Banner Ad Set CUID Method</td>
-  </tr>
-  <tr>
     <td>- (void)hide</td>
     <td>Banner Ad Hiding Method</td>
   </tr>
@@ -58,20 +54,16 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)BIDMADOpenBiddingBannerLoad:(OpenBiddingBanner *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingBanner *)</td>
     <td>If loaded, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingBannerClick:(OpenBiddingBanner *)</td>
+    <td>- (void)onClickAd:(OpenBiddingBanner*)</td>
     <td>If Clicked, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingBannerAllFail:(OpenBiddingBanner *)</td>
+    <td>- (void)onLoadFailAd:(OpenBiddingBanner *) error:(NSError *)</td>
     <td>If Error, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOpenBiddingBannerClosed:(OpenBiddingBanner *)</td>
-    <td>If Closed, this method gets called</td>
   </tr>
 </tbody>
 </table>
@@ -104,10 +96,6 @@
     <td>Interstitial Ad Show Method</td>
   </tr>
   <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>Interstitial Ad Set CUID Method</td>
-  </tr>
-  <tr>
     <td>@property BOOL isAutoReload;</td>
     <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
   </tr>
@@ -130,20 +118,24 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)BIDMADOpenBiddingInterstitialLoad:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingInterstitial *)</td>
     <td>If loaded, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingInterstitialShow:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onShowAd:(OpenBiddingInterstitial *)</td>
     <td>If shown, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingInterstitialClose:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingInterstitial *)</td>
     <td>If closed, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingInterstitialAllFail:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onLoadFailAd:(OpenBiddingInterstitial *) error:(NSError *)</td>
     <td>If failed, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)onClickAd:(OpenBiddingInterstitial *)</td>
+    <td>If clicked, this mehtod gets called</td>
   </tr>
 </tbody>
 </table>
@@ -176,10 +168,6 @@
     <td>Reward Ad Show Method</td>
   </tr>
   <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>Reward Ad Set CUID Method</td>
-  </tr>
-  <tr>
     <td>@property BOOL isAutoReload;</td>
     <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
   </tr>
@@ -202,200 +190,32 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardSkipped:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onSkipAd:(OpenBiddingRewardVideo *)</td>
     <td>If skipped, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoLoad:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingRewardVideo *)</td>
     <td>If loaded, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoShow:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onShowAd:(OpenBiddingRewardVideo *)</td>
     <td>If shown, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoClick:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onClickAd:(OpenBiddingRewardVideo *)</td>
     <td>If Clicked, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoClose:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingRewardVideo *)</td>
     <td>If closed, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoSucceed:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onCompleteAd:(OpenBiddingRewardVideo *)</td>
     <td>If watching success, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)BIDMADOpenBiddingRewardVideoAllFail:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onLoadFailAd:(OpenBiddingRewardVideo *) error:(NSError *)</td>
     <td>If failed, this method gets called</td>
-  </tr>
-</tbody>
-</table>
-
-###  RewardInterstitialAd
-- RewardInterstitial Ad Class
-
-<table>
-<thead>
-  <tr>
-    <th>Function </th>
-    <th>Description</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>@property id &lt;OpenBiddingRewardInterstitialDelegate&gt; delegate</td>
-    <td>RewardInterstitial Ad Delegate Property</td>
-  </tr>
-  <tr>
-    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
-    <td>RewardInterstitial Ad Init Method</td>
-  </tr>
-  <tr>
-    <td>- (void)load</td>
-    <td>RewardInterstitial Ad Load Method </td>
-  </tr>
-  <tr>
-    <td>- (void)show</td>
-    <td>RewardInterstitial Ad Show Method</td>
-  </tr>
-  <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>RewardInterstitial Ad Set CUID Method</td>
-  </tr>
-  <tr>
-    <td>@property BOOL isAutoReload;</td>
-    <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
-  </tr>
-  <tr>
-    <td>- (BOOL)isLoaded</td>
-    <td>Check if the RewardInterstitial Ad is loaded</td>
-  </tr>
-</tbody>
-</table> 
-
-###  OpenBiddingRewardInterstitialDelegate
-- RewardInterstitial Ad Callbacks
-
-<table>
-<thead>
-  <tr>
-    <th>Function </th>
-    <th>Description</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialLoad:(OpenBiddingRewardInterstitial *)</td>
-    <td>If loaded, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialShow:(OpenBiddingRewardInterstitial *)</td>
-    <td>If shown, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialClick:(OpenBiddingRewardInterstitial *)</td>
-    <td>If Clicked, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialClose:(OpenBiddingRewardInterstitial *)</td>
-    <td>If closed, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialSkipped:(OpenBiddingRewardInterstitial *)</td>
-    <td>If skipped, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialSuccess:(OpenBiddingRewardInterstitial *)</td>
-    <td>If watching success, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)OpenBiddingRewardInterstitialAllFail:(OpenBiddingRewardInterstitial *)</td>
-    <td>If failed, this method gets called</td>
-  </tr>
-</tbody>
-</table>
-
-###  BidmadOfferwallAd
-- Offerwall Ad Class
-
-<table>
-<thead>
-  <tr>
-    <th>Function </th>
-    <th>Description</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>@property id &lt;BIDMADOfferwallDelegate&gt; delegate</td>
-    <td>Offerwall Ad Delegate Property</td>
-  </tr>
-  <tr>
-    <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
-    <td>Offerwall Ad Init Method</td>
-  </tr>
-  <tr>
-    <td>- (void)load</td>
-    <td>Offerwall Ad Load Method </td>
-  </tr>
-  <tr>
-    <td>- (void)show</td>
-    <td>Offerwall Ad Show Method</td>
-  </tr>
-  <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>Offerwall Ad Set CUID Method</td>
-  </tr>
-  <tr>
-    <td>- (BOOL)isLoaded</td>
-    <td>Check if the Offerwall Ad is loaded</td>
-  </tr>
-  <tr>
-    <td>- (void)getCurrencyWithCurrencyReceivalCompletion:(void (^)(BOOL, NSInteger))</td>
-    <td>Get Currency from Offerwall Ad and call the escaping closure</td>
-  </tr>
-  <tr>
-    <td>- (void)spendCurrency:(NSInteger) currencySpenditureCompletion:(void (^)(BOOL, NSInteger))</td>
-    <td>Spend Currency from Offerwall Ad and call the escaping closure</td>
-  </tr>
-</tbody>
-</table>
-
-###  BIDMADOfferwallDelegate
--  Offerwall Callbacks 
-
-<table>
-<thead>
-  <tr>
-    <th>Function </th>
-    <th>Description</th>
-  </tr>
-</thead>
-<tbody>
-  <tr>
-    <td>- (void)BIDMADOfferwallLoadAd:(BIDMADOfferwall *)</td>
-    <td>If loaded, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOfferwallShowAd:(BIDMADOfferwall *)</td>
-    <td>If shown, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOfferwallCloseAd:(BIDMADOfferwall *)</td>
-    <td>If closed, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOfferwallFailedAd:(BIDMADOfferwall *)</td>
-    <td>If failed, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOfferwallInitSuccess:(BIDMADOfferwall *)</td>
-    <td>If initialization for Offerwall Ad success, this method gets called</td>
-  </tr>
-  <tr>
-    <td>- (void)BIDMADOfferwallInitFail:(BIDMADOfferwall *) error:(NSString *)</td>
-    <td>If initialization for Offerwall Ad failed, this method gets called</td>
   </tr>
 </tbody>
 </table>
@@ -428,10 +248,6 @@
     <td>AppOpen Ad Show Method</td>
   </tr>
   <tr>
-    <td>- (void)setCUID:(NSString *)</td>
-    <td>AppOpen Ad Set CUID Method</td>
-  </tr>
-  <tr>
     <td>- (void)deregisterForAppOpenAd</td>
     <td>AppOpen Ad Deregister from Auto Loading</td>
   </tr>
@@ -454,23 +270,23 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)OpenBiddingAppOpenAdLoad:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingAppOpenAd *)</td>
     <td>If loaded, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)OpenBiddingAppOpenAdShow:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onShowAd:(OpenBiddingAppOpenAd *)</td>
     <td>If shown, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)OpenBiddingAppOpenAdClick:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onClickAd:(OpenBiddingAppOpenAd *)</td>
     <td>If Clicked, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)OpenBiddingAppOpenAdClose:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingAppOpenAd *)</td>
     <td>If closed, this method gets called</td>
   </tr>
   <tr>
-    <td>- (void)OpenBiddingAppOpenAdAllFail:(OpenBiddingAppOpenAd *) code:(NSString *)</td>
+    <td>- (void)onLoadFailAd:(OpenBiddingAppOpenAd *) error:(NSError *)</td>
     <td>If failed, this method gets called</td>
   </tr>
 </tbody>
@@ -538,6 +354,14 @@
   <tr>
     <td>+ (void)initializeSdk</td>
     <td>Initialize Ad Networks supported by BidmadSDK</td>
+  </tr>
+  <tr>
+    <td>+ (void)setCuid:(NSString *)</td>
+    <td>Set the CUID string for server side callback</td>
+  </tr>
+  <tr>
+    <td>+ (void)setUseServerSideCallback:(BOOL)</td>
+    <td>Set whether server side callback should be used</td>
   </tr>
 </tbody>
 </table>

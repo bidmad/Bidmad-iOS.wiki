@@ -7,10 +7,6 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
 - bodyViewCustom : 바디 (자세한 설명) 노출을 위한 텍스트
 - HeadlineViewCustom: 제목 노출을 위한 텍스트
 - callToActionViewCustom : 버튼 동작을 수행하기 위한 버튼
-- advertiserViewCustom : 광고주 이름을 노출하는 라벨
-- starRatingViewCustom : 앱 설치 광고의 경우 조회하여 평점 노출을 위한 라벨
-- priceViewCustom: 가격 노출을 위한 라벨
-- storeViewCustom : 앱 스토어 이름 노출을 위한 라벨
 
 다음 가이드에서는 XIB를 설정하고 XIB 파일을 BIDMADNativeAdView에 연결하는 방법을 소개합니다.<br>
 
@@ -79,15 +75,11 @@ BidmadSDK 네이티브 광고는 레이아웃 구성을 위해 다음 요소를 
     
     **connections 코드 블록 내부에 배치해야할 코드 라인**
     ```
-    <outlet property="advertiserViewCustom" destination="<#advertiserViewID#>" id="ADV-VW-CT1"/>
     <outlet property="bodyViewCustom" destination="<#bodyViewID#>" id="ADV-VW-CT2"/>
     <outlet property="callToActionViewCustom" destination="<#callToActionViewID#>" id="ADV-VW-CT3"/>
     <outlet property="headlineViewCustom" destination="<#headlineViewID#>" id="ADV-VW-CT4"/>
     <outlet property="iconViewCustom" destination="<#iconViewID#>" id="ADV-VW-CT5"/>
     <outlet property="mediaViewCustom" destination="<#mediaViewID#>" id="ADV-VW-CT6"/>
-    <outlet property="priceViewCustom" destination="<#priceViewID#>" id="ADV-VW-CT7"/>
-    <outlet property="starRatingViewCustom" destination="<#starRatingViewID#>" id="ADV-VW-CT8"/>
-    <outlet property="storeViewCustom" destination="<#storeViewID#>" id="ADV-VW-CT9"/>
     ```
 
 14. 그런 다음 View ID를 검색하여 "destination=" 오른쪽 회색 상자에 붙여넣습니다. View ID는 아래 이미지와 같이 "id=" 값을 통해 식별할 수 있습니다.<br>
