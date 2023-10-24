@@ -1,4 +1,4 @@
-# AppOpen and NativeAd Migration Guide for 7.0.0
+# AppOpen and NativeAd Migration Guide for 6.4.0
 ---
 
 ## AppOpenAd
