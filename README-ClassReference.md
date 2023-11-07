@@ -472,7 +472,7 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)didAdFreeInformationStatusChange:(BidmadAdFreeInformationStatus)status</td>
+    <td>- (void)didAdFreeInformationStatusChange:(BidmadAdFreeInformationStatus)</td>
     <td>When the status changes, this function gets called</td>
   </tr>
 </tbody>
