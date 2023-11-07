@@ -365,3 +365,75 @@
   </tr>
 </tbody>
 </table>
+
+### BidmadNativeAd
+- Native Ad Class
+
+<table>
+<thead>
+  <tr>
+    <th>Function</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (id)initWithZoneID:(NSString *)zoneID</td>
+    <td>Native Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Native Ad Load Method</td>
+  </tr>
+  <tr>
+    <td>- (void)setRootViewController:(UIViewController *) adView:(BIDMADNativeAdView *)</td>
+    <td>Setting the view controller and ad view before viewing the ad</td>
+  </tr>
+  <tr>
+    <td>- (void)removeAdView:(BIDMADNativeAdView *)</td>
+    <td>Removing the ad from ad view before the cell disappears from table view</td>
+  </tr>
+  <tr>
+    <td>+ (BIDMADNativeAdView * _Nullable)findAdViewFromSuperview:(UIView *)superview</td>
+    <td>find the ad view from the container view</td>
+  </tr>
+  <tr>
+    <td>@property id &lt;BidmadNativeAdDelegate&gt; delegate</td>
+    <td>Native Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>@property (readonly) BOOL isLoaded</td>
+    <td>Check if the ad is loaded</td>
+  </tr>
+  <tr>
+    <td>@property (nonatomic, strong) NSString *zoneID</td>
+    <td>Get the zone id associated with the native ad</td>
+  </tr>
+</tbody>
+</table>
+
+### BidmadNativeAdDelegate
+- Native Ad Callback
+
+<table>
+<thead>
+  <tr>
+    <th>Function </th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)onLoadAd:(BidmadNativeAd *)bidmadAd</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)onClickAd:(BidmadNativeAd *)bidmadAd</td>
+    <td>If Clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)onLoadFailAd:(BidmadNativeAd *) error:(NSError *)</td>
+    <td>If Error, this method gets called</td>
+  </tr>
+</tbody>
+</table>
