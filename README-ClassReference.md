@@ -454,7 +454,7 @@
     <td>the current status of ad free</td>
   </tr>
   <tr>
-    <td>+ (void)setDelegate:(id<BidmadAdFreeInformationDelegate>)delegate</td>
+    <td>+ (void)setDelegate:(id<BidmadAdFreeInformationDelegate>)</td>
     <td>setting the delegate where callback will be given to. The callback will be given when the status changes</td>
   </tr>
 </tbody>
