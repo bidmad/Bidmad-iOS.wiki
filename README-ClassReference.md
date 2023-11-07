@@ -6,7 +6,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -48,7 +48,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -74,7 +74,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -112,7 +112,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -146,7 +146,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -184,7 +184,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -226,7 +226,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -264,7 +264,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -298,7 +298,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -418,7 +418,7 @@
 <table>
 <thead>
   <tr>
-    <th>Function </th>
+    <th>Function</th>
     <th>Description</th>
   </tr>
 </thead>
@@ -434,6 +434,68 @@
   <tr>
     <td>- (void)onLoadFailAd:(BidmadNativeAd *) error:(NSError *)</td>
     <td>If Error, this method gets called</td>
+  </tr>
+</tbody>
+</table>
+
+### BidmadAdFreeInformation
+- This class provides events to let user know when to show or hide advertisements
+
+<table>
+<thead>
+  <tr>
+    <th>Function</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>+ (BidmadAdFreeInformationStatus)status</td>
+    <td>the current status of ad free</td>
+  </tr>
+  <tr>
+    <td>+ (void)setDelegate:(id<BidmadAdFreeInformationDelegate>)delegate</td>
+    <td>setting the delegate where callback will be given to. The callback will be given when the status changes</td>
+  </tr>
+</tbody>
+</table>
+
+### BidmadAdFreeInformationDelegate
+- This delegate is set to let the app know changes in ad free status 
+
+<table>
+<thead>
+  <tr>
+    <th>Function</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)didAdFreeInformationStatusChange:(BidmadAdFreeInformationStatus)status</td>
+    <td>When the status changes, this function gets called</td>
+  </tr>
+</tbody>
+</table>
+
+### BidmadAdFreeInformationStatus
+- This is an enum structurue that shows status whether the advertisement should be blocked (not shown) or passed (shown).
+
+<table>
+<thead>
+  <tr>
+    <th>Case</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>BidmadAdFreeInformationStatusPassed</td>
+    <td>Advertisement should be shown to the user of your app</td>
+  </tr>
+  <tr>
+    <td>BidmadAdFreeInformationStatusBlocked</td>
+    <td>Advertisement should not be shown to the user of your app</td>
   </tr>
 </tbody>
 </table>
