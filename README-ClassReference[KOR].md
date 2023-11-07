@@ -6,7 +6,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -48,7 +48,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -74,7 +74,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -112,7 +112,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -146,7 +146,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -184,7 +184,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -226,7 +226,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -264,7 +264,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -298,7 +298,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -372,7 +372,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -418,7 +418,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -444,7 +444,7 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
@@ -466,14 +466,14 @@
 <table>
 <thead>
   <tr>
-    <th>함수</th>
+    <th>메서드</th>
     <th>설명</th>
   </tr>
 </thead>
 <tbody>
   <tr>
     <td>- (void)didAdFreeInformationStatusChange:(BidmadAdFreeInformationStatus)</td>
-    <td>상태가 변경되면 이 함수가 호출됩니다</td>
+    <td>상태가 변경되면 이 메서드가 호출됩니다</td>
   </tr>
 </tbody>
 </table>
