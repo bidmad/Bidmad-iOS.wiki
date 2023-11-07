@@ -13,7 +13,7 @@
 <tbody>
   <tr>
     <td>@property id &lt;BIDMADOpenBiddingBannerDelegate&gt; delegate</td>
-    <td>배너 광고 대리자 속성</td>
+    <td>배너 광고 Delegate 프로퍼티</td>
   </tr>
   <tr>
     <td>- (id)initWith:(UIViewController *) containerView:(UIView *) zoneID:(NSString *)</td>
@@ -81,7 +81,7 @@
 <tbody>
   <tr>
     <td>@property id &lt;BIDMADOpenBiddingInterstitialDelegate&gt; delegate</td>
-    <td>전면 광고 대리자 속성</td>
+    <td>전면 광고 Delegate 프로퍼티</td>
   </tr>
   <tr>
     <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
@@ -153,7 +153,7 @@
 <tbody>
   <tr>
     <td>@property id &lt;BIDMADOpenBiddingRewardVideoDelegate&gt; delegate</td>
-    <td>보상형 광고 대리자 속성</td>
+    <td>보상형 광고 Delegate 프로퍼티</td>
   </tr>
   <tr>
     <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
@@ -233,7 +233,7 @@
 <tbody>
   <tr>
     <td>@property id &lt;OpenBiddingAppOpenAdDelegate&gt; delegate</td>
-    <td>AppOpen 광고 대리자 속성</td>
+    <td>AppOpen 광고 Delegate 프로퍼티</td>
   </tr>
   <tr>
     <td>- (id)initWith:(UIViewController *) zoneID:(NSString *)</td>
@@ -399,7 +399,7 @@
   </tr>
   <tr>
     <td>@property id &lt;BidmadNativeAdDelegate&gt; delegate</td>
-    <td>네이티브 광고 대리자 속성</td>
+    <td>네이티브 광고 Delegate 프로퍼티</td>
   </tr>
   <tr>
     <td>@property (readonly) BOOL isLoaded</td>
@@ -455,13 +455,13 @@
   </tr>
   <tr>
     <td>+ (void)setDelegate:(id&lt;BidmadAdFreeInformationDelegate&gt;)</td>
-    <td>콜백이 제공될 대리자 설정. 상태 변경 시 콜백이 제공됩니다</td>
+    <td>콜백이 제공될 Delegate 설정. 상태 변경 시 콜백이 제공됩니다</td>
   </tr>
 </tbody>
 </table>
 
 ### BidmadAdFreeInformationDelegate
-- 이 대리자는 광고 무료 상태의 변경 사항을 알려주기 위해 설정됩니다.
+- 이 Delegate는 광고 무료 상태의 변경 사항을 알려주기 위해 설정됩니다.
 
 <table>
 <thead>
