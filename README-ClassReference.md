@@ -344,11 +344,11 @@
     <td>Get Test Device ID</td>
   </tr>
   <tr>
-    <td>+ (NSNumber * _Nullable)isChildDirectedTreament</td>
+    <td>+ (NSNumber *)isChildDirectedTreament</td>
     <td>Get Property of Child directed ad setting</td>
   </tr>
   <tr>
-    <td>+ (NSNumber * _Nullable)isUserConsentCCPA</td>
+    <td>+ (NSNumber *)isUserConsentCCPA</td>
     <td>Get Property of CCPA Consent</td>
   </tr>
   <tr>
@@ -394,7 +394,7 @@
     <td>Removing the ad from ad view before the cell disappears from table view</td>
   </tr>
   <tr>
-    <td>+ (BIDMADNativeAdView * _Nullable)findAdViewFromSuperview:(UIView *)superview</td>
+    <td>+ (BIDMADNativeAdView *)findAdViewFromSuperview:(UIView *)superview</td>
     <td>find the ad view from the container view</td>
   </tr>
   <tr>
