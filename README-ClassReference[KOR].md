@@ -309,7 +309,7 @@
   </tr>
   <tr>
     <td>+ (BOOL)getAdvertiserTrackingEnabled</td>
-    <td>광고주 추적 설정 가져오기</td>
+    <td>광고주 추적 설정</td>
   </tr>
   <tr>
     <td>+ (void)reqAdTrackingAuthorizationWith:(void (^)(BidmadTrackingAuthorizationStatus))</td>
@@ -333,7 +333,7 @@
   </tr>
   <tr>
     <td>+ (NSString *)bidmadVersion</td>
-    <td>bidmad 버전 가져오기</td>
+    <td>bidmad 버전</td>
   </tr>
   <tr>
     <td>+ (void)setTestDeviceId:(NSString *)</td>
@@ -341,15 +341,15 @@
   </tr>
   <tr>
     <td>+ (NSString *)testDeviceId</td>
-    <td>테스트 디바이스 ID 가져오기</td>
+    <td>테스트 디바이스 ID</td>
   </tr>
   <tr>
     <td>+ (NSNumber *)isChildDirectedTreament</td>
-    <td>아동 지향 광고 설정 속성 가져오기</td>
+    <td>아동 지향 광고 설정 프로퍼티</td>
   </tr>
   <tr>
     <td>+ (NSNumber *)isUserConsentCCPA</td>
-    <td>CCPA 동의 속성 가져오기</td>
+    <td>CCPA 동의 프로퍼티</td>
   </tr>
   <tr>
     <td>+ (void)initializeSdk</td>
@@ -407,7 +407,7 @@
   </tr>
   <tr>
     <td>@property (nonatomic, strong) NSString *zoneID</td>
-    <td>네이티브 광고와 연결된 존 ID 가져오기</td>
+    <td>네이티브 광고와 연결된 존 ID</td>
   </tr>
 </tbody>
 </table>
