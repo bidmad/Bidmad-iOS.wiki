@@ -4,6 +4,8 @@ Beginning of May 1, Apple will be enforcing developers to integrate Privacy Mani
 
 And in doing so, if you do not embed a correct privacy manifest file into your app, AppStore will reject your application with an email, detailing what APIs used in your app require the description of reasons for usage.
 
+Because the privacy manifest file does not apply to static frameworks, the following instruction on how to apply the manifest file manually is provided. 
+
 And, in terms of our BidmadSDK & dependent Ad Network SDKs, the following privacy manifest guide will cover the data usage & API usage. However, your application may require additional description. So, please refer to the Apple's guide to further check if your application requires any additional descriptions: [Describing use of required reason API](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api)
 
 #### Creating privacy manifest & embedding the file to your app

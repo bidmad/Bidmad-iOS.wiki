@@ -4,6 +4,8 @@
 
 따라서 앱에 적절한 개인정보 보호 매니페스트 파일을 포함하지 않으면, 앱스토어에서 제출한 앱의 업데이트 및 배포를 거부할 수 있습니다.
 
+개인정보 보호 매니페스트 파일이 정적 프레임워크에는 적용되지 않기 때문에, 매니페스트 파일을 수동으로 적용하는 방법을 사용자에게 안내드립니다.
+
 다음 개인정보 보호 매니페스트 가이드는 저희 BidmadSDK 및 관련 광고 네트워크 SDK에 대한 데이터 사용 및 API 사용을 커버합니다. 그러나 제출하실 앱은 사용하시는 API 및 타사 라이브러리 사용에 따라 추가적인 설명이 필요할 수 있습니다. 추가적인 설명이 필요한지 확인하시려면, Apple의 가이드를 참조해 주세요: [Describing use of required reason api](https://developer.apple.com/documentation/bundleresources/privacy_manifest_files/describing_use_of_required_reason_api)
 
 #### 개인정보 보호 매니페스트 생성 및 앱에 파일 삽입하기
