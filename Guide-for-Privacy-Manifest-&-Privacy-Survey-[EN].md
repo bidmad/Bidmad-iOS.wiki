@@ -1,5 +1,7 @@
 # Guide for Privacy Manifest & Privacy Survey [EN]
 
+__For Unreal Engine users, please follow the [Guide for Privacy Manifest (Unreal Only)](https://github.com/bidmad/Bidmad-Unreal/wiki/Guide-for-Privacy-Manifest-(Unreal-Only)-%5BEN%5D#embedding-the-privacy-manifest-file-to-your-app) and skip to [App distribution & privacy label generation](https://github.com/bidmad/Bidmad-iOS/wiki/Guide-for-Privacy-Manifest-&-Privacy-Survey-%5BEN%5D#app-distribution--privacy-label-generation) section below.__
+
 Beginning of May 1, Apple will be enforcing developers to integrate Privacy Manifest into their applications to allow better understanding of privacy specifics by the App Store users. [Privacy updates for App Store submissions](https://developer.apple.com/news/?id=3d8a9yyh)
 
 And in doing so, if you do not embed a correct privacy manifest file into your app, AppStore will reject your application with an email, detailing what APIs used in your app require the description of reasons for usage.
