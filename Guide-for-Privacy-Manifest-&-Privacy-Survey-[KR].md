@@ -1,6 +1,6 @@
 # Guide for Privacy Manifest & Privacy Survey [KR]
 
-__언리얼 엔진 유저의 경우 [Guide for Privacy Manifest (Unreal Only)](https://github.com/bidmad/Bidmad-Unreal/wiki/Guide-for-Privacy-Manifest-(Unreal-Only)-%5BKR%5D#개인정보-보호-매니페스트-생성-및-앱에-파일-삽입하기)를 따라한 뒤, 아래 [앱 배포 및 개인정보 라벨 생성](https://github.com/bidmad/Bidmad-iOS/wiki/Guide-for-Privacy-Manifest-&-Privacy-Survey-%5BKR%5D#앱-배포-및-개인정보-라벨-생성) 섹션을 진행해주세요.__
+__\*\* 언리얼 엔진 유저의 경우 [Guide for Privacy Manifest (Unreal Only)](https://github.com/bidmad/Bidmad-Unreal/wiki/Guide-for-Privacy-Manifest-(Unreal-Only)-%5BKR%5D#개인정보-보호-매니페스트-생성-및-앱에-파일-삽입하기)를 따라한 뒤, 아래 [앱 배포 및 개인정보 라벨 생성](https://github.com/bidmad/Bidmad-iOS/wiki/Guide-for-Privacy-Manifest-&-Privacy-Survey-%5BKR%5D#앱-배포-및-개인정보-라벨-생성) 섹션을 진행해주세요. \*\*__
 
 5월 1일부터 Apple은 App Store 사용자가 개인 정보 보호 디테일을 더 잘 이해할 수 있도록 앱의 개인정보 보호 매니페스트 적용을 강제할 예정입니다. 참고: [App Store 제출에 대한 개인정보 보호 업데이트](https://developer.apple.com/news/?id=3d8a9yyh)
 
