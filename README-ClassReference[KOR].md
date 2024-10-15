@@ -54,11 +54,11 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)onLoadAd:(OpenBiddingBanner *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingBanner *) info:(BidmadInfo *)</td>
     <td>로드되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onClickAd:(OpenBiddingBanner*)</td>
+    <td>- (void)onClickAd:(OpenBiddingBanner*) info:(BidmadInfo *)</td>
     <td>클릭되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
@@ -118,15 +118,15 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)onLoadAd:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingInterstitial *) info:(BidmadInfo *)</td>
     <td>로드되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onShowAd:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onShowAd:(OpenBiddingInterstitial *) info:(BidmadInfo *)</td>
     <td>표시되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onCloseAd:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingInterstitial *) info:(BidmadInfo *)</td>
     <td>닫히면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
@@ -134,7 +134,7 @@
     <td>실패하면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onClickAd:(OpenBiddingInterstitial *)</td>
+    <td>- (void)onClickAd:(OpenBiddingInterstitial *) info:(BidmadInfo *)</td>
     <td>클릭되면 이 메서드가 호출됩니다</td>
   </tr>
 </tbody>
@@ -190,27 +190,27 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)onSkipAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onSkipAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>건너뛰면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onLoadAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>로드되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onShowAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onShowAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>표시되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onClickAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onClickAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>클릭되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onCloseAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>닫히면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onCompleteAd:(OpenBiddingRewardVideo *)</td>
+    <td>- (void)onCompleteAd:(OpenBiddingRewardVideo *) info:(BidmadInfo *)</td>
     <td>시청 성공 시 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
@@ -270,19 +270,19 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)onLoadAd:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onLoadAd:(OpenBiddingAppOpenAd *) info:(BidmadInfo *)</td>
     <td>로드되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onShowAd:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onShowAd:(OpenBiddingAppOpenAd *) info:(BidmadInfo *)</td>
     <td>표시되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onClickAd:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onClickAd:(OpenBiddingAppOpenAd *) info:(BidmadInfo *)</td>
     <td>클릭되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onCloseAd:(OpenBiddingAppOpenAd *)</td>
+    <td>- (void)onCloseAd:(OpenBiddingAppOpenAd *) info:(BidmadInfo *)</td>
     <td>닫히면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
@@ -424,11 +424,11 @@
 </thead>
 <tbody>
   <tr>
-    <td>- (void)onLoadAd:(BidmadNativeAd *)bidmadAd</td>
+    <td>- (void)onLoadAd:(BidmadNativeAd *)bidmadAd info:(BidmadInfo *)</td>
     <td>로드되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
-    <td>- (void)onClickAd:(BidmadNativeAd *)bidmadAd</td>
+    <td>- (void)onClickAd:(BidmadNativeAd *)bidmadAd info:(BidmadInfo *)</td>
     <td>클릭되면 이 메서드가 호출됩니다</td>
   </tr>
   <tr>
