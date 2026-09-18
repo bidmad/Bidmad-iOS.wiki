@@ -220,6 +220,86 @@
 </tbody>
 </table>
 
+###  BidmadFullscreenAd
+-  Fullscreen Ad Class handling both interstitial and rewarded ads (v7.1.0 or higher)
+
+<table>
+<thead>
+  <tr>
+    <th>Function</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BidmadFullscreenAdDelegate&gt; delegate</td>
+    <td>Fullscreen Ad Delegate Property</td>
+  </tr>
+  <tr>
+    <td>- (id)initWithZoneID:(NSString *)</td>
+    <td>Fullscreen Ad Init Method</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>Fullscreen Ad Load Method</td>
+  </tr>
+  <tr>
+    <td>- (void)showOn:(UIViewController *)</td>
+    <td>Fullscreen Ad Show Method</td>
+  </tr>
+  <tr>
+    <td>@property BOOL isAutoReload;</td>
+    <td>Set true for auto-reload ad (when ad is shown, another ad is loaded automatically). Set false for NO auto reload</td>
+  </tr>
+</tbody>
+</table>
+
+###  BidmadFullscreenAdDelegate
+-  Fullscreen Ad Callbacks
+
+<table>
+<thead>
+  <tr>
+    <th>Function</th>
+    <th>Description</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)bidmadFullscreenLoadWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If loaded, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenLoadFailWithAd:(BidmadFullscreenAd *) error:(NSError *)</td>
+    <td>If failed to load, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenShowWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If shown, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenShowFailWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *) error:(NSError *)</td>
+    <td>If failed to show, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenClickWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If clicked, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenSkipWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If skipped, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenCompleteWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If watching success, this method gets called</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenCloseWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>If closed, this method gets called</td>
+  </tr>
+</tbody>
+</table>
+
 ###  BidmadAppOpenAd
 -  BidmadAppOpenAd Class 
 

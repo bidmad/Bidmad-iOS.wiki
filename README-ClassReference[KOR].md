@@ -220,6 +220,86 @@
 </tbody>
 </table>
 
+### BidmadFullscreenAd
+- 전면 광고와 보상형 광고를 하나의 클래스로 사용할 수 있는 전체화면 광고 클래스 (v7.1.0 이상)
+
+<table>
+<thead>
+  <tr>
+    <th>메서드</th>
+    <th>설명</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>@property id &lt;BidmadFullscreenAdDelegate&gt; delegate</td>
+    <td>전체화면 광고 Delegate 프로퍼티</td>
+  </tr>
+  <tr>
+    <td>- (id)initWithZoneID:(NSString *)</td>
+    <td>전체화면 광고 초기화 메서드</td>
+  </tr>
+  <tr>
+    <td>- (void)load</td>
+    <td>전체화면 광고 로드 메서드</td>
+  </tr>
+  <tr>
+    <td>- (void)showOn:(UIViewController *)</td>
+    <td>전체화면 광고 표시 메서드</td>
+  </tr>
+  <tr>
+    <td>@property BOOL isAutoReload;</td>
+    <td>자동으로 광고를 다시로드하려면 true로 설정하십시오 (광고가 표시되면 다른 광고가 자동으로 로드됨). 자동으로 다시로드하지 않으려면 false로 설정하십시오</td>
+  </tr>
+</tbody>
+</table>
+
+### BidmadFullscreenAdDelegate
+- 전체화면 광고 콜백
+
+<table>
+<thead>
+  <tr>
+    <th>메서드</th>
+    <th>설명</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>- (void)bidmadFullscreenLoadWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>로드되면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenLoadFailWithAd:(BidmadFullscreenAd *) error:(NSError *)</td>
+    <td>로드에 실패하면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenShowWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>표시되면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenShowFailWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *) error:(NSError *)</td>
+    <td>표시에 실패하면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenClickWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>클릭되면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenSkipWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>건너뛰면 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenCompleteWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>시청 성공 시 이 메서드가 호출됩니다</td>
+  </tr>
+  <tr>
+    <td>- (void)bidmadFullscreenCloseWithAd:(BidmadFullscreenAd *) info:(BidmadInfo *)</td>
+    <td>닫히면 이 메서드가 호출됩니다</td>
+  </tr>
+</tbody>
+</table>
+
 ### BidmadAppOpenAd
 - BidmadAppOpenAd 클래스
 
