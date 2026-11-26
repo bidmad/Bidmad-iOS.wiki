@@ -1,6 +1,8 @@
 ### SDK Guide
 
-- BidmadSDK - Get Started ([KOR](https://github.com/bidmad/Bidmad-iOS/blob/main/README.md)|[ENG](https://github.com/bidmad/Bidmad-iOS/blob/main/README[ENG].md))
+- BidmadSDK - Get Started ([KOR](https://github.com/bidmad/Bidmad-iOS/blob/main/README.md)|[ENG](https://github.com/bidmad/Bidmad-iOS/blob/main/README%5BEN%5D.md))
+- CocoaPods Installation Guide (7.1.1 and earlier)
+([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/CocoaPods-Installation-Guide-%5BENG%5D) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/CocoaPods-Installation-Guide-%5BKOR%5D))
 - Apple privacy survey
 ([[ENG]](https://github.com/bidmad/Bidmad-iOS/wiki/Apple-privacy-survey%5BENG%5D) | [[KOR]](https://github.com/bidmad/Bidmad-iOS/wiki/Apple-privacy-survey%5BKOR%5D))
 - iOS GDPR Guide 
